@@ -5,7 +5,7 @@
 - `mcp.template.json`：豆包工作自定义 MCP 连接器的 stdio 参数模板（`command` / `args` / `env`）。
 - `skill/jianying-operator/SKILL.md`：Agent 行为规范（第 0 步首响、五确认点、快速模式三红线、隐私分级、不假成功）。
 - `install.py`：默认 dry-run；`--apply` 会在 `host_integration/mcp.rendered.json` 生成替换好本机路径的渲染结果（已 gitignore）。豆包工作没有公开可写的本地配置文件，脚本不会修改客户端数据。
-- `contract_smoke.py`：按模板替换当前 Python、仓库根、临时数据目录并真实拉起 stdio MCP 代理，验证初始化、27 工具、能力探测、项目往返与快速模式门禁。
+- `contract_smoke.py`：按模板替换当前 Python、仓库根、临时数据目录并真实拉起 stdio MCP 代理，验证初始化、29 工具、能力探测、项目往返与快速模式门禁。
 
 ## 导入豆包工作
 
@@ -15,7 +15,7 @@
    - `command`：本仓库 venv 的 `python.exe`
    - `args`：`-m jianying_operator.mcp_server --data-dir <DATA_DIR> --client doubao_work`
    - `env`：`PYTHONPATH=<OPERATOR_ROOT>`、`PYTHONIOENCODING=utf-8`
-4. 保存并重启/刷新连接器，确认出现 `jianying-operator` 与 27 个 `jy_*` 工具。
+4. 保存并重启/刷新连接器，确认出现 `jianying-operator` 与 29 个 `jy_*` 工具。
 5. 将 `skill/jianying-operator/SKILL.md` 导入为任务 Skill；若客户端不支持文件导入，粘贴正文。
 
 ## 命令
